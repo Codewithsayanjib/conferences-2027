@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B-ranked AI Conferences 2027</title>
+<meta name="description" content="CORE B-ranked AI/ML/CV conferences you can take part in from India in 2027 — held in India, or hybrid so you can present online — with full-paper submission deadlines in 2027.">
+<style>
+  :root{
+    --bg:#f4f6fa; --card:#ffffff; --ink:#15233b; --muted:#5b6b85;
+    --line:#dce3ef; --head:#1f3a5f; --head-ink:#ffffff;
+    --accent:#2d6cdf; --good:#1a7f52; --good-bg:#e4f5ec;
+    --warn:#9a6a00; --warn-bg:#fbf1d8; --bad:#a6334a; --bad-bg:#fbe6ea;
+    --chip:#eef2f9; --bluebadge:#1f4fa6; --bluebadge-bg:#e5edfb;
+  }
+  :root:not([data-theme="light"]){
+    @media (prefers-color-scheme: dark){
+      --bg:#0e1420; --card:#161e2d; --ink:#e7edf7; --muted:#9fb0c9;
+      --line:#283550; --head:#132742; --head-ink:#eaf1ff;
+      --accent:#6ea2ff; --good:#5fd39b; --good-bg:#12331f; --warn:#e9c45f; --warn-bg:#33290c;
+      --bad:#ff92a6; --bad-bg:#371620; --chip:#1e2a40; --bluebadge:#b9cdf2; --bluebadge-bg:#16233c;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0e1420; --card:#161e2d; --ink:#e7edf7; --muted:#9fb0c9;
+    --line:#283550; --head:#132742; --head-ink:#eaf1ff;
+    --accent:#6ea2ff; --good:#5fd39b; --good-bg:#12331f; --warn:#e9c45f; --warn-bg:#33290c;
+    --bad:#ff92a6; --bad-bg:#371620; --chip:#1e2a40; --bluebadge:#b9cdf2; --bluebadge-bg:#16233c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 16px 64px}
+  header.top{background:var(--head);color:var(--head-ink);padding:30px 0 26px;margin-bottom:22px;
+    border-bottom:3px solid var(--accent)}
+  header.top .wrap{padding-bottom:0}
+  h1{margin:0 0 6px;font-size:1.72rem;letter-spacing:-.02em}
+  .sub{color:#c6d4ea;margin:0;font-size:.99rem}
+  :root[data-theme="dark"] .sub,:root:not([data-theme="light"]) .sub{color:var(--muted)}
+  .meta{margin-top:12px;font-size:.82rem;color:#aebfdc}
+  h2{font-size:1.24rem;margin:34px 0 6px;letter-spacing:-.01em}
+  .h2note{color:var(--muted);margin:0 0 12px;font-size:.92rem}
+  p{color:var(--ink)}
+  .lead{font-size:1.02rem;color:var(--muted)}
+  .verdict{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--good);
+    border-radius:12px;padding:16px 20px;margin:4px 0 4px;box-shadow:0 1px 2px rgba(20,35,59,.04)}
+  .verdict b{color:var(--ink)}
+  .crit{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}
+  .crit span{background:var(--chip);border:1px solid var(--line);border-radius:999px;
+    padding:4px 12px;font-size:.84rem;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+    box-shadow:0 1px 2px rgba(20,35,59,.04);margin-top:8px}
+  .scroll{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;min-width:860px;font-size:.87rem}
+  th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{background:var(--head);color:var(--head-ink);font-weight:600;font-size:.81rem;letter-spacing:.01em}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:color-mix(in srgb,var(--accent) 6%,transparent)}
+  .conf{font-weight:700;color:var(--ink)}
+  .where{color:var(--muted);font-size:.83rem}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.75rem;font-weight:600;white-space:nowrap}
+  .p-good{background:var(--good-bg);color:var(--good)}
+  .p-warn{background:var(--warn-bg);color:var(--warn)}
+  .p-bad{background:var(--bad-bg);color:var(--bad)}
+  .p-b{background:var(--bluebadge-bg);color:var(--bluebadge)}
+  .x{color:var(--bad);font-weight:700}
+  .ok{color:var(--good);font-weight:700}
+  .est{color:var(--muted);font-style:italic}
+  a{color:var(--accent)}
+  .note{font-size:.84rem;color:var(--muted)}
+  ul.reasons{margin:16px 0 0;padding-left:18px;color:var(--muted)}
+  ul.reasons li{margin:7px 0}
+  footer{margin-top:40px;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+  .toggle{position:absolute;top:18px;right:16px;background:rgba(255,255,255,.12);color:#fff;
+    border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:6px 11px;font-size:.8rem;cursor:pointer}
+  .headwrap{position:relative;max-width:1180px;margin:0 auto}
+  .legend{font-size:.8rem;color:var(--muted);margin-top:9px}
+  .legend b{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="headwrap">
+    <button class="toggle" onclick="(function(){var r=document.documentElement;var d=(r.getAttribute('data-theme')==='dark')||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',d?'light':'dark');})()">◐ Theme</button>
+  </div>
+  <div class="wrap">
+    <h1>B-ranked AI conferences you can join from India &mdash; 2027</h1>
+    <p class="sub">CORE&nbsp;B-ranked AI / ML / CV / data-science venues with a full-paper (not camera-ready) deadline in 2027 &mdash; held in India (attend in person) <b>or</b> hybrid (present online from India).</p>
+    <p class="meta">Checked 3 Dec 2026 &middot; Ranks read from the official CORE/ICORE portal (ICORE2026) &middot; Only facts a source states; inferred dates are marked.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="verdict">
+    <p style="margin:0 0 6px"><b>The shortlist exists &mdash; but it&rsquo;s mostly &ldquo;hybrid&rdquo;, not &ldquo;in India&rdquo;.</b> Seven CORE&nbsp;B conferences in your scope have 2027 deadlines, but <b>all are hosted abroad</b>, and several are in-person by default. <b>No CORE&nbsp;B conference is confirmed to be hosted in India in 2027 with a 2027 deadline</b> (the familiar India names &mdash; COMSNETS, ICDCN, ICISS, CODS &mdash; are National-ranked now and/or had 2026 deadlines; DSAA was in New&nbsp;Delhi in <em>2026</em>).</p>
+    <p class="note" style="margin:8px 0 0">So the realistic path is the <b>hybrid / online-presentation</b> one. <b>PRICAI</b> is the most reliably online-friendly (recent editions ran hybrid); for the IEEE ones (IJCNN, SMC, ICIP) confirm the author virtual-presentation policy before you count on joining remotely.</p>
+  </div>
+
+  <div class="crit">
+    <span>CORE B (verified on the portal)</span>
+    <span>AI / ML / CV / data science</span>
+    <span>Held in India <b>or</b> hybrid</span>
+    <span>Full-paper deadline in 2027</span>
+  </div>
+
+  <h2>CORE B conferences with a 2027 full-paper deadline</h2>
+  <p class="h2note">Every rank below was read directly from the CORE/ICORE portal (ICORE2026 edition). Dates marked <span class="est">italic</span> are inferred from the last cycle, not yet published by the organizer.</p>
+  <div class="card scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Conference</th>
+          <th>Field</th>
+          <th>CORE rank</th>
+          <th>2027 host</th>
+          <th>Dates</th>
+          <th>Full-paper deadline</th>
+          <th>In 2027?</th>
+          <th>Join online from India?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="conf">PRICAI 2027</span><br><span class="where">Pacific Rim Intl. Conf. on AI &middot; 24th</span></td>
+          <td>Artificial intelligence (broad)</td>
+          <td><span class="pill p-b">B</span></td>
+          <td>Pacific-Rim country <span class="est">TBD</span></td>
+          <td><span class="est">~18&ndash;20 Nov 2027</span></td>
+          <td><span class="est">~28 Jun 2027</span></td>
+          <td><span class="ok">Likely yes</span></td>
+          <td><span class="pill p-good">Most likely</span><br><span class="note">2022 Shanghai &amp; 2023 Jakarta ran hybrid</span></td>
+        </tr>
+        <tr>
+          <td><span class="conf">IJCNN 2027</span><br><span class="where">Intl. Joint Conf. on Neural Networks &middot; IEEE/INNS</span></td>
+          <td>Neural networks, ML</td>
+          <td><span class="pill p-b">B</span></td>
+          <td>Cape Town, South Africa</td>
+          <td>14&ndash;18 Jun 2027</td>
+          <td>31 Jan 2027 <span class="pill p-good">official</span></td>
+          <td><span class="ok">Yes</span></td>
+          <td><span class="pill p-warn">Verify</span><br><span class="note">No virtual option stated; in-person default</span></td>
+        </tr>
+        <tr>
+          <td><span class="conf">IEEE SMC 2027</span><br><span class="where">Systems, Man &amp; Cybernetics</span></td>
+          <td>AI, cybernetics, systems</td>
+          <td><span class="pill p-b">B</span></td>
+          <td>Ho Chi Minh City, Vietnam</td>
+          <td>6&ndash;10 Oct 2027</td>
+          <td>8 Apr 2027 <span class="pill p-good">official</span></td>
+          <td><span class="ok">Yes</span></td>
+          <td><span class="pill p-warn">Verify</span><br><span class="note">No virtual option stated on site</span></td>
+        </tr>
+        <tr>
+          <td><span class="conf">ICIP 2027</span><br><span class="where">IEEE Intl. Conf. on Image Processing</span></td>
+          <td>Image processing, CV</td>
+          <td><span class="pill p-b">B</span></td>
+          <td>Singapore (Marina Bay)</td>
+          <td>29 Nov&ndash;3 Dec 2027</td>
+          <td><span class="est">Not announced (expect early&ndash;mid 2027)</span></td>
+          <td><span class="ok">Likely yes</span></td>
+          <td><span class="pill p-warn">Verify</span><br><span class="note">IEEE SPS flagship; virtual presentation rare</span></td>
+        </tr>
+        <tr>
+          <td><span class="conf">ICTAI 2027</span><br><span class="where">IEEE Intl. Conf. on Tools with AI</span></td>
+          <td>Applied AI, ML tools</td>
+          <td><span class="pill p-b">B</span></td>
+          <td><span class="est">TBD</span></td>
+          <td><span class="est">~2&ndash;4 Nov 2027</span></td>
+          <td><span class="est">~22 Jul 2027</span></td>
+          <td><span class="ok">Likely yes</span></td>
+          <td><span class="pill p-warn">Verify</span><br><span class="note">Historically in-person</span></td>
+        </tr>
+        <tr>
+          <td><span class="conf">ICONIP 2027</span><br><span class="where">Intl. Conf. on Neural Information Processing &middot; APNNS</span></td>
+          <td>Neural nets, DL, ML</td>
+          <td><span class="pill p-b">B</span></td>
+          <td><span class="est">TBD (2026 Melbourne)</span></td>
+          <td><span class="est">~Nov 2027</span></td>
+          <td><span class="est">~Jun 2027</span></td>
+          <td><span class="ok">Likely yes</span></td>
+          <td><span class="pill p-warn">Mode TBA</span></td>
+        </tr>
+        <tr>
+          <td><span class="conf">DSAA 2027</span><br><span class="where">IEEE Intl. Conf. on Data Science &amp; Advanced Analytics</span></td>
+          <td>Data science, ML analytics</td>
+          <td><span class="pill p-b">B</span></td>
+          <td><span class="est">TBD (2026 New Delhi; 2025 Birmingham)</span></td>
+          <td><span class="est">~Oct 2027</span></td>
+          <td><span class="est">~mid 2027</span></td>
+          <td><span class="ok">Likely yes</span></td>
+          <td><span class="pill p-warn">Mode TBA</span><br><span class="note">Series rotated to India in 2026</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="legend"><b>Verify</b> = held in person by default; a virtual/online-presentation option is not confirmed for 2027, so check the author/registration page before relying on remote participation (important for Indian authors who can&rsquo;t travel). <b>Official</b> deadlines: only IJCNN (31 Jan 2027) and IEEE&nbsp;SMC (8 Apr 2027) are published; the rest are inferred from the last cycle.</p>
+
+  <h2>The &ldquo;attend in India&rdquo; path</h2>
+  <p class="h2note">You said you&rsquo;d attend in person if it&rsquo;s in India. Here is the honest state of CORE-ranked venues actually hosted in India &mdash; none clears both &ldquo;B rank&rdquo; and &ldquo;2027 deadline&rdquo; right now.</p>
+  <div class="card scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Conference</th>
+          <th>CORE rank (now)</th>
+          <th>India edition</th>
+          <th>Deadline</th>
+          <th>Why it doesn&rsquo;t fit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="conf">DSAA</span><br><span class="where">Data Science &amp; Advanced Analytics</span></td>
+          <td><span class="pill p-b">B</span></td>
+          <td>New Delhi &middot; 6&ndash;9 Oct 2026</td>
+          <td>~2026 <span class="pill p-bad">passed</span></td>
+          <td>Right rank, in India &mdash; but it was the <b>2026</b> edition; 2027 host not announced (see table above).</td>
+        </tr>
+        <tr>
+          <td><span class="conf">ICDCN</span><br><span class="where">Distributed Computing &amp; Networking</span></td>
+          <td><span class="pill p-warn">National: India</span><br><span class="note">B in CORE2018</span></td>
+          <td>NITK Surathkal &middot; 4&ndash;7 Jan 2027</td>
+          <td>30 Jul 2026 <span class="pill p-bad">passed</span></td>
+          <td>Rank dropped below B; winter conference, so its deadline fell in 2026.</td>
+        </tr>
+        <tr>
+          <td><span class="conf">COMSNETS</span><br><span class="where">Communication Systems &amp; Networks</span></td>
+          <td><span class="pill p-warn">National: India</span></td>
+          <td>Bengaluru &middot; 5&ndash;9 Jan 2027</td>
+          <td>~Aug&ndash;Oct 2026 <span class="pill p-bad">passed</span></td>
+          <td>Below B; deadline in 2026.</td>
+        </tr>
+        <tr>
+          <td><span class="conf">ICISS</span><br><span class="where">Information Systems Security</span></td>
+          <td><span class="pill p-warn">National: India</span></td>
+          <td>CMI Chennai &middot; 16&ndash;20 Dec 2026</td>
+          <td>24 Jul 2026 <span class="pill p-bad">passed</span></td>
+          <td>Below B; deadline in 2026. ICISS 2027 (Dec 2027) would submit ~mid-2027 &mdash; call not out.</td>
+        </tr>
+        <tr>
+          <td><span class="conf">CODS</span><br><span class="where">Data Science &middot; ACM IKDD</span></td>
+          <td><span class="pill p-warn">National: India</span></td>
+          <td>DAU Gandhinagar &middot; 13&ndash;16 Dec 2026</td>
+          <td>20 Aug 2026 <span class="pill p-bad">passed</span></td>
+          <td>Below B, fully physical; deadline in 2026.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:10px">Verify any rank at <a href="https://portal.core.edu.au/conf-ranks/" target="_blank" rel="noopener">portal.core.edu.au</a>. &ldquo;National: India&rdquo; is a CORE grade below B. Several of these were B in older CORE/ERA editions.</p>
+
+  <h2>How to use this</h2>
+  <ul class="reasons">
+    <li><b>Want online participation?</b> Target <b>PRICAI 2027</b> first (recent editions were hybrid). For <b>IJCNN</b>, <b>IEEE&nbsp;SMC</b> and <b>ICIP</b>, email the organizers / read the registration page to confirm a virtual-presentation option before submitting &mdash; IEEE policies vary by edition and by visa situation.</li>
+    <li><b>Deadlines to watch now:</b> IJCNN&nbsp;2027 closes <b>31 Jan 2027</b> and IEEE&nbsp;SMC&nbsp;2027 closes <b>8 Apr 2027</b> &mdash; these are the two firm 2027 dates in the shortlist.</li>
+    <li><b>Watch for calls:</b> PRICAI, ICTAI, ICONIP, DSAA and ICIP 2027 deadlines aren&rsquo;t published yet; their last-cycle timing puts them in mid&ndash;late 2027. Re-check hosts and mode when the calls appear.</li>
+    <li><b>If &ldquo;in India + hybrid&rdquo; matters more than the rank:</b> the companion <b>CS/AI Conferences 2027</b> tracker lists many IEEE / Springer venues in India that are genuinely hybrid with real 2027 deadlines &mdash; they are mostly National/unranked, but they meet the India + hybrid + 2027 test that the B-ranked set does not.</li>
+  </ul>
+
+  <footer>
+    Ranks: CORE/ICORE Conference Portal, ICORE2026 edition (portal.core.edu.au), read per venue. Dates/venues: official conference sites (ijcnn.org/2027, ieee-smc2027.org, 2027.ieeeicip.org, pricai.org, dsaa.ieee.org) and their last editions. Inferred dates are marked; nothing here is invented. Ranks and calls change &mdash; confirm on the official pages before submitting.
+  </footer>
+
+</div>
+</body>
+</html>
