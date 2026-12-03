@@ -5,7 +5,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 
-CHECKED = "2026-12-01"
+CHECKED = "2026-12-03"
 COLS = ["Group", "Acronym", "Full name", "Edition", "Publisher / series", "Indexing",
         "Location", "Region", "Conference dates", "Submission deadline", "Deadline status",
         "Notification", "Camera-ready", "Mode", "Topic area", "Page limit",
@@ -129,9 +129,9 @@ CONFS = [
     # ---------- Watchlist (outside window) ----------
     c("Watchlist", "NEXAI 2027", "Next-Generation AI & Agentic Intelligence", "—",
       "Springer LNNS", "Scopus", "NorthCap Univ., Gurugram, HR", "North",
-      "4–5 Mar 2027", "2026-12-01", "Outside window", "1 Jan 2027 (rolling)", "25 Jan 2027", "Hybrid",
+      "4–5 Mar 2027", "2026-12-01", "Deadline passed", "1 Jan 2027 (rolling)", "25 Jan 2027", "Hybrid",
       "AI, agentic AI, GenAI/LLMs, NLP", "", "", "https://nexai2027.ncuindia.edu/",
-      "Deadline extended from 22 Nov to 1 Dec 2026, still before the window. Watch for a further extension into January.",
+      "Full-paper deadline 1 Dec 2026 passed with no extension shown on the official site (3 Dec 2026); submission portal still live. Watch for a late extension into January.",
       fee_student="₹7,500 early bird to 25 Jan 2027, ₹8,500 regular (GST not stated)",
       fee_regular="₹9,000 early bird, ₹11,000 regular, academician/faculty (GST not stated)",
       fee_online="Not listed (no separate online rate)"),
@@ -163,10 +163,10 @@ CONFS = [
       fee_regular="₹10,000 general teacher/research scholar early bird, ₹11,000 after (members: ₹8,000 / ₹8,800); GST not stated",
       fee_online="Not listed (no separate online rate)"),
     c("Watchlist", "IEM-ICDC 2027", "Intl. Conf. on Computational Intelligence, Data Science and Cloud Computing", "5th",
-      "Springer format (series not stated)", "Not verified", "IEM, Kolkata, WB", "East",
+      "Springer LNNS", "Scopus, INSPEC", "IEM, Kolkata, WB", "East",
       "17–19 Mar 2027", "2026-12-31", "Outside window", "4 Feb 2027", "20 Feb 2027 (reg. by 10 Feb 2027)", "Unconfirmed",
       "Computational intelligence, data science", "Minimum 10 pages, Springer format", "", "https://www.iemicdc.org/",
-      "Official site (1 Dec 2026) gives 31 Dec 2026 as the full-paper deadline (was 10 Dec on EasyChair), one day before the window; a further extension would bring it in."),
+      "Official site (3 Dec 2026) confirms the Springer LNNS series (Scopus/INSPEC indexed) and still gives 31 Dec 2026 as the full-paper deadline, one day before the window; a further extension would bring it in."),
     c("Watchlist", "CONECCT 2027", "IEEE Intl. Conf. on Electronics, Computing and Communication Technologies", "13th",
       "IEEE (Bangalore Section)", "IEEE Xplore", "Bengaluru, KA", "South",
       "29–31 Jul 2027", "2026-12-15", "Outside window", "15 Feb 2027", "", "Unconfirmed",
@@ -227,11 +227,11 @@ CONFS = [
       "Oct 2027 (expected)", "Expected Aug 2027", "Expected (2026 pattern)", "", "", "Unconfirmed",
       "AI, computing", "", "", "https://icaic.in/",
       "2026: deadline 15 Aug, conference 22–24 Oct. Watch for the 2027 call."),
-    c("Watchlist", "ICACCP 2027", "Intl. Conf. on Advanced Computational and Communication Paradigms", "—",
+    c("Watchlist", "ICACCP 2027", "Intl. Conf. on Advanced Computational and Communication Paradigms", "6th",
       "Springer (ICACCP 2025 proceedings published by Springer)", "Not confirmed", "SMIT, Sikkim", "East",
-      "8–10 Apr 2027", "2026-12-20", "Outside window", "8 Feb 2027", "Not listed (author reg. by 22 Feb 2027)", "Hybrid",
+      "8–10 Apr 2027", "2026-12-20", "Outside window", "8 Feb 2027", "Early bird reg. 11 Feb 2027 (author reg. by 22 Feb 2027)", "Hybrid",
       "Computing, communication, AI", "", "", "https://icaccpa.in/",
-      "Deadline 20 Dec 2026, before the window; an extension would bring it in."),
+      "Biennial series (6th edition). Deadline still 20 Dec 2026 on the official site (3 Dec 2026), before the window; an extension would bring it in."),
     # ---------- Added 17 Nov 2026: user-requested checks ----------
     c("IEEE", "ICISS 2027", "Intl. Conf. on Intelligent Sustainable Systems", "9th",
       "IEEE (Conference ID #72087)", "IEEE Xplore (expected)", "SCAD College of Engg. & Tech., Tirunelveli, TN", "South",
@@ -443,6 +443,13 @@ CONFS = [
       "Intelligent computing, data science", "Not listed", "₹9,000 + GST non-IEEE student author",
       "https://icicdse.mait.ac.in/", "Fee table published but no deadline or publisher yet; submission portal 'to be announced'.",
       "₹9,000 non-IEEE Indian student author, ₹10,200 late (IEEE: ₹7,500 / ₹8,500); GST extra", "₹12,000 non-IEEE academician, ₹13,200 late (IEEE: ₹10,000 / ₹11,000); GST extra", "Not listed"),
+    # ---------- Added 3 Dec 2026 ----------
+    c("IEEE", "AISP 2027", "Intl. Conf. on Artificial Intelligence and Signal Processing", "6th",
+      "IEEE (tech. co-sponsor: IEEE Hyderabad Section; no record no. shown)", "IEEE Xplore (expected)", "VIT-AP University, Amaravati, AP", "South",
+      "16–18 Oct 2027", "Not published", "Not published", "Not listed", "Not listed", "Unconfirmed",
+      "AI, ML/DL, NLP, signal & image processing", "5 pages (extra pages charged)", "Not listed",
+      "https://www.aisp.in/", "NEW 3 Dec 2026. IEEE Hyderabad Section; AISP 2023–2025 editions in IEEE Xplore. Conference Oct 2027, so the deadline will fall in 2027, but the site says \"manuscript submission details will be updated soon\".",
+      "Not listed", "Not listed", "Not listed"),
 ]
 
 # Verification: "Official site" (details read from the organizer's page), "Listing site" (aggregator/index only),
@@ -494,6 +501,7 @@ QUALITY = {
  "ITI 2027":     ("Official site", "SCRS series; past publisher not verified.", "Not published"),
  "CSCT 2027":    ("Official site", "SCRS series; earlier CSCT editions in Springer (not re-verified).", "Not published"),
  "SANKALP 2027": ("Official site", "Past publisher not verified.", "Not published"),
+ "AISP 2027":    ("Official site", "AISP 2023–2025 editions in IEEE Xplore (IEEE Hyderabad Section).", "Not published"),
 }
 TOPIC_RE = __import__("re").compile(r"AI|ML|DL|CV|NLP|vision|learning|intelligen|data science|pattern", __import__("re").I)
 def fit_score(r):
@@ -532,6 +540,7 @@ for r in CONFS:
 
 # One entry per refresh; newest first. The refresh task prepends to this list.
 CHANGELOG = [
+ ("2026-12-03", "Added AISP 2027 (IEEE Hyderabad Section, VIT-AP, 6th edition; deadline TBA, conference Oct 2027). IEM-ICDC publisher confirmed as Springer LNNS (Scopus/INSPEC). NEXAI deadline (1 Dec) passed with no extension. No imminent-deadline watchlist venue (ICRCICN, INDIACom, CONECCT, GCON, IIPS-CoMET, ICACCP, IEM-ICDC) was extended into the 2027 window."),
  ("2026-12-01", "Added ITAI (hybrid, USA, LNNS, deadline 16 Jan), ICMDRSE (hybrid IEEE, Pune, 10 Jan, ₹7,500 + GST student), ICCIS, ICCI, ICDSE and ICICDSE; COEP CON moved to IEEE (real deadline 31 Mar 2027), ICARC moved to Watchlist (real deadline was 27 Nov), COMSYS to Watchlist (UK venue, no online option); CIS, ICSISCET, ITI, CEEE dates changed; ICRTC (31 Mar) and ICASAC (25 Mar) deadlines published; SCRS, ICISS and IIPS-CoMET fees found."),
  ("2026-11-20", "Added ICSFT 2027 (IEEE Pune Section, MMCOE Pune, hybrid, deadline 7 Jan 2027, non-IEEE student ₹7,080 incl. GST)."),
  ("2026-11-18", "Added affordable venues: ICLADIS (₹1,500–2,000), ICIPTM (₹6,000), CICTS, ADSSSC, ICASAC; added COMSYS 2027 (Springer LNNS, deadline 1 Feb). CSNT and ESCI added to watchlist (cheap but deadlines passed). New ≤ ₹7k filter, cheapest-first sort and a private status tracker."),
